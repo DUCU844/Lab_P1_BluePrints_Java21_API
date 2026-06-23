@@ -8,6 +8,7 @@ import org.springframework.stereotype.Component;
  * This matches the baseline behavior of the reference lab before students implement custom filters.
  */
 @Component
+@org.springframework.context.annotation.Profile("!redundancy & !undersampling")
 public class IdentityFilter implements BlueprintsFilter {
     @Override
     public Blueprint apply(Blueprint bp) { return bp; }
